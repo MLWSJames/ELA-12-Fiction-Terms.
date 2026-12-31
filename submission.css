@@ -1,0 +1,8 @@
+.txt10{font:600 14px/1.5 system-ui;padding:10px 14px;background:#104b2a;color:white;border:1px solid #c79433;border-radius:10px;cursor:pointer}
+.txt10:hover{background:#18613c}nav{flex-wrap:wrap;padding-block:8px}
+#submission10{position:fixed;inset:0;background:#09291599;overflow:auto;z-index:1000;padding:6vh 12px}
+#submission10 form{max-width:560px;margin:auto;background:white;padding:22px;border-radius:16px;color:#123f29}
+#submission10 input,#submission10 select{display:block;padding:10px;width:100%;font:16px system-ui;background:white;border:1px solid #97b2a0;border-radius:7px;margin:4px 0 12px;color:#173f2b}
+#submission10 h3{margin:0 0 14px}#submission10 label{display:block;padding:0}#submission10 p{margin:15px 0}#submission10 small{display:block;font-size:14px;color:#426553}#submission10 output{display:block;white-space:pre-line;overflow-wrap:anywhere;margin-top:12px}.close10{float:right}.panel .txt10{margin:15px 0 0}
+@media(max-width:660px){nav{height:auto!important}nav>.txt10{width:100%}#submission10{padding-top:10px}}
+@media print{.txt10,#submission10{display:none}}
